@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #071426;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #29415f;
+}
+
+header h2 {
+    color: #55e7e5;
+}
+
+header p {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.hero {
+    padding: 55px 0 35px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    color: #55e7e5;
+}
+
+.hero p {
+    color: #b8c8dc;
+    line-height: 1.7;
+}
+
+.panel {
+    background: #102541;
+    border: 1px solid #315174;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 22px 0;
+}
+
+.panel h2 {
+    margin-bottom: 18px;
+    font-size: 19px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 15px;
+    margin: 12px 0;
+    background: #08182c;
+    color: white;
+    border: 1px solid #46688f;
+    border-radius: 9px;
+    font-size: 15px;
+    resize: vertical;
+}
+
+button {
+    background: #55e7e5;
+    color: #071426;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffffff;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.metrics div {
+    background: #08182c;
+    padding: 18px;
+    border-radius: 9px;
+}
+
+.metrics small {
+    color: #9eb3cc;
+}
+
+.metrics h2 {
+    margin-top: 10px;
+    color: #55e7e5;
+}
+
+#promptResult,
+#outputResult,
+#benchmarkResult {
+    background: #08182c;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    text-align: center;
+    color: #9eb3cc;
+    padding: 30px 0;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .metrics {
+        grid-template-columns: 1fr;
+    }
+
+    header p {
+        font-size: 9px;
+    }
+}

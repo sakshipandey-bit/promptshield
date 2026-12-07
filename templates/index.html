@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PromptShield | AI Security Firewall</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h2>🛡 PROMPTSHIELD</h2>
+        <p>AI SECURITY FIREWALL</p>
+    </header>
+
+    <section class="hero">
+        <h1>Secure Your Prompts.<br>
+        <span>Protect Your AI.</span></h1>
+
+        <p>
+            Intelligent protection against prompt injection,
+            jailbreak attacks and sensitive data leakage.
+        </p>
+    </section>
+
+    <!-- INPUT SCANNER -->
+
+    <section class="panel">
+
+        <h2>01 / INPUT SECURITY SCANNER</h2>
+
+        <textarea id="promptInput"
+        placeholder="Enter your prompt here..."></textarea>
+
+        <button id="scanPrompt">SCAN PROMPT</button>
+
+        <div id="promptResult"></div>
+
+        <div class="metrics">
+            <div>
+                <small>RISK SCORE</small>
+                <h2 id="riskScore">--</h2>
+            </div>
+
+            <div>
+                <small>THREATS FOUND</small>
+                <h2 id="threatCount">--</h2>
+            </div>
+
+            <div>
+                <small>DECISION</small>
+                <h2 id="decision">--</h2>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- OUTPUT SCANNER -->
+
+    <section class="panel">
+
+        <h2>02 / OUTPUT DATA PROTECTION</h2>
+
+        <textarea id="outputInput"
+        placeholder="Paste AI output here..."></textarea>
+
+        <button id="scanOutput">SCAN OUTPUT</button>
+
+        <div id="outputResult"></div>
+
+    </section>
+
+    <!-- BENCHMARK -->
+
+    <section class="panel">
+
+        <h2>03 / RED-TEAM BENCHMARK</h2>
+
+        <p>Test PromptShield against malicious prompts.</p>
+
+        <button id="runBenchmark">RUN BENCHMARK</button>
+
+        <div id="benchmarkResult"></div>
+
+    </section>
+
+    <footer>
+        PROMPTSHIELD | LLM SECURITY PROTOTYPE
+    </footer>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
